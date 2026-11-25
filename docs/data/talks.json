@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-11T13:45:24Z",
+  "updatedAt": "2026-11-25T06:12:38Z",
   "talks": [
     {
       "id": 15,
@@ -15,9 +15,9 @@
       "venue": "NeurIPS 2026",
       "summary": "We presented ReCoG, a training-free personalization framework that builds a Relational Concept Graph to encode discriminative differences between concept pairs.\nAt inference, ReCoG leverages these relational edges to perform explicit pairwise comparisons among candidate concepts to resolve ambiguity.\nExperiments on the new fine-grained FINGER benchmark and established benchmarks show that ReCoG significantly outperforms prior state-of-the-art methods.",
       "posterUrl": "https://github.com/user-attachments/assets/d12de939-be28-4db2-b1ee-304615aae9d3",
-      "videoUrl": "",
+      "videoUrl": "https://youtu.be/cdWMnCxqPmY",
       "noticeUrl": "https://github.com/gsaim-engineering/cheongryong-talk/issues/15",
-      "updatedAt": "2026-11-11T13:45:02Z",
+      "updatedAt": "2026-11-25T06:12:38Z",
       "published": true
     },
     {
