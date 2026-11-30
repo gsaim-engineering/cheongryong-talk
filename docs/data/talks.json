@@ -1,6 +1,25 @@
 {
-  "updatedAt": "2026-11-30T05:07:42Z",
+  "updatedAt": "2026-11-30T05:08:18Z",
   "talks": [
+    {
+      "id": 17,
+      "month": "2026-12",
+      "title": "Vector-Based Hand Gesture Representation for Stable Interaction",
+      "speaker": "김경민",
+      "affiliation": "채영호 교수님 연구실",
+      "eventDate": "2026-12-22",
+      "time": "16:00~17:00",
+      "date": "2026. 12. 22. 16:00~17:00",
+      "location": "301관 904호",
+      "category": "미디어·공간 인터랙션",
+      "venue": "IEEE Access",
+      "summary": "본 연구는 손가락의 굽힘 상태와 손가락 간 관계를 결합한 12차원 벡터 기반 손 제스처 표현 방법을 제안하여, 실시간 상호작용에서 발생하는 제스처 인식의 불안정성을 개선하였다. 기존 딥러닝 기반 인식 방법과의 비교 실험을 통해 높은 실시간 인식 정확도와 낮은 비의도적 명령 활성화 빈도를 확인하였으며, 제스처의 명시적 정의와 안정적인 연속 입력 처리가 가능함을 입증하였다. 특히 학습 데이터에 의존하지 않는 규칙 기반 표현 방식을 통해 제스처 정의의 해석 가능성과 다양한 상호작용 환경으로의 확장 가능성을 제시하였다.",
+      "posterUrl": "",
+      "videoUrl": "",
+      "noticeUrl": "https://github.com/gsaim-engineering/cheongryong-talk/issues/17",
+      "updatedAt": "2026-11-30T05:08:18Z",
+      "published": true
+    },
     {
       "id": 16,
       "month": "2026-12",
