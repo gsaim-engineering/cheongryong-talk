@@ -1,6 +1,25 @@
 {
-  "updatedAt": "2026-12-27T08:31:00Z",
+  "updatedAt": "2026-12-27T08:31:24Z",
   "talks": [
+    {
+      "id": 19,
+      "month": "2027-01",
+      "title": "RefGC-SR^2: Reference-guided Super-Resolution and Refinement of AI Generated Content",
+      "speaker": "성제훈",
+      "affiliation": "오지형 교수님 연구실",
+      "eventDate": "2027-01-19",
+      "time": "10:00~11:00",
+      "date": "2027. 01. 19. 10:00~11:00",
+      "location": "301관 904호",
+      "category": "AI·컴퓨터 비전",
+      "venue": "ICLR 2027",
+      "summary": "This work pioneers a new task, Reference-Guided Generated Content Super-Resolution-Refinement (RefGC-SR2), that simultaneously restores fine-grained details, corrects generative artifacts, and enhances spatial resolution. By introducing a novel real-world triplet data generation pipeline and a frequency-aware diffusion transformer, the proposed approach significantly outperforms existing refinement and super-resolution methods in both identity fidelity and high-resolution detail recovery.",
+      "posterUrl": "",
+      "videoUrl": "",
+      "noticeUrl": "https://github.com/gsaim-engineering/cheongryong-talk/issues/19",
+      "updatedAt": "2026-12-27T08:31:24Z",
+      "published": true
+    },
     {
       "id": 18,
       "month": "2027-01",
