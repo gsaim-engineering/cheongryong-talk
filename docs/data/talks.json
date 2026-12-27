@@ -1,6 +1,25 @@
 {
-  "updatedAt": "2026-11-30T05:08:18Z",
+  "updatedAt": "2026-12-27T08:31:00Z",
   "talks": [
+    {
+      "id": 18,
+      "month": "2027-01",
+      "title": "Misalignment-Free Defocus Deblurring via Optically Guided Aligned Synthesis",
+      "speaker": "이승훈",
+      "affiliation": "김영빈 교수님 연구실",
+      "eventDate": "2027-01-19",
+      "time": "10:00~11:00",
+      "date": "2027. 01. 19. 10:00~11:00",
+      "location": "301관 904호",
+      "category": "AI·컴퓨터 비전",
+      "venue": "WACV 2027",
+      "summary": "디포커스 디블러링에서 실제 촬영 쌍 사이의 미세한 정합 오차(misalignment)가 픽셀 단위 지도학습에 그대로 전이되는 문제를 다루기 위해, 정합된 실제 쌍에 의존하는 대신 선명한 원본 영상의 픽셀 격자 위에서 블러 영상을 직접 합성하는 학습 프레임워크를 제안한다. 이를 위해 부호를 갖는 상대 디포커스량으로 매개화된 Geometry-Aware INR Kernel Estimator와 Blur-Engine-Constrained 적대적 적응으로 실제 광학 블러의 특성을 반영한 정렬된 학습 쌍을 생성하고, 추정된 커널 필드를 조건으로 복원 네트워크를 학습한다. 그 결과 오정렬된 쌍에 대한 픽셀 단위 지도 없이도 DPDD 벤치마크에서 기존 지도학습 기반 방법과 대등한 수준의 복원 품질을 보이며, 정합 오차에서 비롯되는 아티팩트를 구조적으로 회피할 수 있음을 보인다.",
+      "posterUrl": "",
+      "videoUrl": "",
+      "noticeUrl": "https://github.com/gsaim-engineering/cheongryong-talk/issues/18",
+      "updatedAt": "2026-12-27T08:31:00Z",
+      "published": true
+    },
     {
       "id": 17,
       "month": "2026-12",
